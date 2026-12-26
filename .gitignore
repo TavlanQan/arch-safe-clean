@@ -1,0 +1,12 @@
+# Local editor and operating-system files
+*~
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Shell tooling output
+.shellcheck-cache/
+
+# Local test artifacts
+.test-tmp/
